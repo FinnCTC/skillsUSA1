@@ -1,0 +1,16 @@
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\bin\Debug\net7.0-windows\Employee Weekly Pay Calculator.exe
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\bin\Debug\net7.0-windows\Employee Weekly Pay Calculator.deps.json
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\bin\Debug\net7.0-windows\Employee Weekly Pay Calculator.runtimeconfig.json
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\bin\Debug\net7.0-windows\Employee Weekly Pay Calculator.dll
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\bin\Debug\net7.0-windows\Employee Weekly Pay Calculator.pdb
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee_Weekly_Pay_Calculator.Form1.resources
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.csproj.GenerateResource.cache
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.AssemblyInfoInputs.cache
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.AssemblyInfo.cs
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.csproj.CoreCompileInputs.cache
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.dll
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\refint\Employee Weekly Pay Calculator.dll
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.pdb
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\Employee Weekly Pay Calculator.genruntimeconfig.cache
+C:\Users\FMayberry1s\Desktop\SkillsUSA1\Employee Weekly Pay Calculator\Employee Weekly Pay Calculator\obj\Debug\net7.0-windows\ref\Employee Weekly Pay Calculator.dll
